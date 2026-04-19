@@ -1,0 +1,13 @@
+{
+  "name": "skyrimbonelimitfix",
+  "version": "1",
+  "dependencies": 
+  [
+    "xbyak",
+    "detours",
+    "directxtk",
+    "fmt",
+    "rapidcsv",
+    "spdlog"
+  ]
+}
